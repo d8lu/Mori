@@ -1,0 +1,1093 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		70282B532F514C0B007A84D7 /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 70282B522F514C0B007A84D7 /* DeviceActivity.framework */; };
+		70282B5B2F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 70282B502F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		706713AA2F5BCF7000B2450A /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 70B6D8492F56A67200856099 /* ManagedSettings.framework */; };
+		706713AC2F5BCF7000B2450A /* ManagedSettingsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 706713AB2F5BCF7000B2450A /* ManagedSettingsUI.framework */; };
+		706713B42F5BCF7000B2450A /* MoriShieldConfiguration.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 706713A92F5BCF7000B2450A /* MoriShieldConfiguration.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		70B6D84A2F56A67200856099 /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 70B6D8492F56A67200856099 /* ManagedSettings.framework */; };
+		70B6D8522F56A67200856099 /* MoriShieldActionExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 70B6D8482F56A67200856099 /* MoriShieldActionExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		70D0F6FE2F5BFC7600A89FF0 /* MoriUtils.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 70D0F6F62F5BFC7600A89FF0 /* MoriUtils.framework */; };
+		70D0F6FF2F5BFC7600A89FF0 /* MoriUtils.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 70D0F6F62F5BFC7600A89FF0 /* MoriUtils.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		70D0F7042F5BFDAB00A89FF0 /* MoriUtils.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 70D0F6F62F5BFC7600A89FF0 /* MoriUtils.framework */; };
+		70D0F7052F5BFDAB00A89FF0 /* MoriUtils.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 70D0F6F62F5BFC7600A89FF0 /* MoriUtils.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		70D0F7092F5BFDAF00A89FF0 /* MoriUtils.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 70D0F6F62F5BFC7600A89FF0 /* MoriUtils.framework */; };
+		70D0F70A2F5BFDAF00A89FF0 /* MoriUtils.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 70D0F6F62F5BFC7600A89FF0 /* MoriUtils.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		70D0F70E2F5BFDB300A89FF0 /* MoriUtils.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 70D0F6F62F5BFC7600A89FF0 /* MoriUtils.framework */; };
+		70D0F70F2F5BFDB300A89FF0 /* MoriUtils.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 70D0F6F62F5BFC7600A89FF0 /* MoriUtils.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		70282B592F514C0B007A84D7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 700704412F358C5D00CE9053 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 70282B4F2F514C0B007A84D7;
+			remoteInfo = MoriDeviceActivityMonitorExtension;
+		};
+		706713B22F5BCF7000B2450A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 700704412F358C5D00CE9053 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 706713A82F5BCF7000B2450A;
+			remoteInfo = MoriShieldConfiguration;
+		};
+		70B6D8502F56A67200856099 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 700704412F358C5D00CE9053 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 70B6D8472F56A67200856099;
+			remoteInfo = MoriShieldActionExtension;
+		};
+		70D0F6FC2F5BFC7600A89FF0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 700704412F358C5D00CE9053 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 70D0F6F52F5BFC7600A89FF0;
+			remoteInfo = MoriUtils;
+		};
+		70D0F7062F5BFDAB00A89FF0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 700704412F358C5D00CE9053 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 70D0F6F52F5BFC7600A89FF0;
+			remoteInfo = MoriUtils;
+		};
+		70D0F70B2F5BFDAF00A89FF0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 700704412F358C5D00CE9053 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 70D0F6F52F5BFC7600A89FF0;
+			remoteInfo = MoriUtils;
+		};
+		70D0F7102F5BFDB300A89FF0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 700704412F358C5D00CE9053 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 70D0F6F52F5BFC7600A89FF0;
+			remoteInfo = MoriUtils;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		70282B472F5145A8007A84D7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				706713B42F5BCF7000B2450A /* MoriShieldConfiguration.appex in Embed Foundation Extensions */,
+				70B6D8522F56A67200856099 /* MoriShieldActionExtension.appex in Embed Foundation Extensions */,
+				70282B5B2F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70D0F7032F5BFC7600A89FF0 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				70D0F6FF2F5BFC7600A89FF0 /* MoriUtils.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70D0F7082F5BFDAB00A89FF0 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				70D0F7052F5BFDAB00A89FF0 /* MoriUtils.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70D0F70D2F5BFDAF00A89FF0 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				70D0F70A2F5BFDAF00A89FF0 /* MoriUtils.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70D0F7122F5BFDB300A89FF0 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				70D0F70F2F5BFDB300A89FF0 /* MoriUtils.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		700704492F358C5D00CE9053 /* Mori.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Mori.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		70282B502F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MoriDeviceActivityMonitorExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		70282B522F514C0B007A84D7 /* DeviceActivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceActivity.framework; path = System/Library/Frameworks/DeviceActivity.framework; sourceTree = SDKROOT; };
+		706713A92F5BCF7000B2450A /* MoriShieldConfiguration.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MoriShieldConfiguration.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		706713AB2F5BCF7000B2450A /* ManagedSettingsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettingsUI.framework; path = System/Library/Frameworks/ManagedSettingsUI.framework; sourceTree = SDKROOT; };
+		70B6D8482F56A67200856099 /* MoriShieldActionExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MoriShieldActionExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		70B6D8492F56A67200856099 /* ManagedSettings.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettings.framework; path = System/Library/Frameworks/ManagedSettings.framework; sourceTree = SDKROOT; };
+		70D0F6F62F5BFC7600A89FF0 /* MoriUtils.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = MoriUtils.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		70282B5C2F514C0B007A84D7 /* Exceptions for "MoriDeviceActivityMonitorExtension" folder in "MoriDeviceActivityMonitorExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 70282B4F2F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension */;
+		};
+		706713B72F5BCF7000B2450A /* Exceptions for "MoriShieldConfiguration" folder in "MoriShieldConfiguration" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 706713A82F5BCF7000B2450A /* MoriShieldConfiguration */;
+		};
+		70B6D8532F56A67200856099 /* Exceptions for "MoriShieldActionExtension" folder in "MoriShieldActionExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 70B6D8472F56A67200856099 /* MoriShieldActionExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		7007044B2F358C5D00CE9053 /* Mori */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Mori;
+			sourceTree = "<group>";
+		};
+		70282B542F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				70282B5C2F514C0B007A84D7 /* Exceptions for "MoriDeviceActivityMonitorExtension" folder in "MoriDeviceActivityMonitorExtension" target */,
+			);
+			path = MoriDeviceActivityMonitorExtension;
+			sourceTree = "<group>";
+		};
+		706713AD2F5BCF7000B2450A /* MoriShieldConfiguration */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				706713B72F5BCF7000B2450A /* Exceptions for "MoriShieldConfiguration" folder in "MoriShieldConfiguration" target */,
+			);
+			path = MoriShieldConfiguration;
+			sourceTree = "<group>";
+		};
+		70B6D84B2F56A67200856099 /* MoriShieldActionExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				70B6D8532F56A67200856099 /* Exceptions for "MoriShieldActionExtension" folder in "MoriShieldActionExtension" target */,
+			);
+			path = MoriShieldActionExtension;
+			sourceTree = "<group>";
+		};
+		70D0F6F72F5BFC7600A89FF0 /* MoriUtils */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MoriUtils;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		700704462F358C5D00CE9053 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				70D0F6FE2F5BFC7600A89FF0 /* MoriUtils.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70282B4D2F514C0B007A84D7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				70282B532F514C0B007A84D7 /* DeviceActivity.framework in Frameworks */,
+				70D0F70E2F5BFDB300A89FF0 /* MoriUtils.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		706713A62F5BCF7000B2450A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				706713AA2F5BCF7000B2450A /* ManagedSettings.framework in Frameworks */,
+				70D0F7042F5BFDAB00A89FF0 /* MoriUtils.framework in Frameworks */,
+				706713AC2F5BCF7000B2450A /* ManagedSettingsUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70B6D8452F56A67200856099 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				70B6D84A2F56A67200856099 /* ManagedSettings.framework in Frameworks */,
+				70D0F7092F5BFDAF00A89FF0 /* MoriUtils.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70D0F6F32F5BFC7600A89FF0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		700704402F358C5D00CE9053 = {
+			isa = PBXGroup;
+			children = (
+				7007044B2F358C5D00CE9053 /* Mori */,
+				70282B542F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension */,
+				70B6D84B2F56A67200856099 /* MoriShieldActionExtension */,
+				706713AD2F5BCF7000B2450A /* MoriShieldConfiguration */,
+				70D0F6F72F5BFC7600A89FF0 /* MoriUtils */,
+				70282B512F514C0B007A84D7 /* Frameworks */,
+				7007044A2F358C5D00CE9053 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7007044A2F358C5D00CE9053 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				700704492F358C5D00CE9053 /* Mori.app */,
+				70282B502F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension.appex */,
+				70B6D8482F56A67200856099 /* MoriShieldActionExtension.appex */,
+				706713A92F5BCF7000B2450A /* MoriShieldConfiguration.appex */,
+				70D0F6F62F5BFC7600A89FF0 /* MoriUtils.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		70282B512F514C0B007A84D7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				70282B522F514C0B007A84D7 /* DeviceActivity.framework */,
+				70B6D8492F56A67200856099 /* ManagedSettings.framework */,
+				706713AB2F5BCF7000B2450A /* ManagedSettingsUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		70D0F6F12F5BFC7600A89FF0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		700704482F358C5D00CE9053 /* Mori */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 700704542F358C5F00CE9053 /* Build configuration list for PBXNativeTarget "Mori" */;
+			buildPhases = (
+				700704452F358C5D00CE9053 /* Sources */,
+				700704462F358C5D00CE9053 /* Frameworks */,
+				700704472F358C5D00CE9053 /* Resources */,
+				70282B472F5145A8007A84D7 /* Embed Foundation Extensions */,
+				70D0F7032F5BFC7600A89FF0 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				70282B5A2F514C0B007A84D7 /* PBXTargetDependency */,
+				70B6D8512F56A67200856099 /* PBXTargetDependency */,
+				706713B32F5BCF7000B2450A /* PBXTargetDependency */,
+				70D0F6FD2F5BFC7600A89FF0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7007044B2F358C5D00CE9053 /* Mori */,
+			);
+			name = Mori;
+			packageProductDependencies = (
+			);
+			productName = Mori;
+			productReference = 700704492F358C5D00CE9053 /* Mori.app */;
+			productType = "com.apple.product-type.application";
+		};
+		70282B4F2F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 70282B5D2F514C0B007A84D7 /* Build configuration list for PBXNativeTarget "MoriDeviceActivityMonitorExtension" */;
+			buildPhases = (
+				70282B4D2F514C0B007A84D7 /* Frameworks */,
+				70282B4C2F514C0B007A84D7 /* Sources */,
+				70282B4E2F514C0B007A84D7 /* Resources */,
+				70D0F7122F5BFDB300A89FF0 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				70D0F7112F5BFDB300A89FF0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				70282B542F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension */,
+			);
+			name = MoriDeviceActivityMonitorExtension;
+			packageProductDependencies = (
+			);
+			productName = MoriDeviceActivityMonitorExtension;
+			productReference = 70282B502F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		706713A82F5BCF7000B2450A /* MoriShieldConfiguration */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 706713B82F5BCF7000B2450A /* Build configuration list for PBXNativeTarget "MoriShieldConfiguration" */;
+			buildPhases = (
+				706713A52F5BCF7000B2450A /* Sources */,
+				706713A62F5BCF7000B2450A /* Frameworks */,
+				706713A72F5BCF7000B2450A /* Resources */,
+				70D0F7082F5BFDAB00A89FF0 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				70D0F7072F5BFDAB00A89FF0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				706713AD2F5BCF7000B2450A /* MoriShieldConfiguration */,
+			);
+			name = MoriShieldConfiguration;
+			packageProductDependencies = (
+			);
+			productName = MoriShieldConfiguration;
+			productReference = 706713A92F5BCF7000B2450A /* MoriShieldConfiguration.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		70B6D8472F56A67200856099 /* MoriShieldActionExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 70B6D8542F56A67200856099 /* Build configuration list for PBXNativeTarget "MoriShieldActionExtension" */;
+			buildPhases = (
+				70B6D8442F56A67200856099 /* Sources */,
+				70B6D8452F56A67200856099 /* Frameworks */,
+				70B6D8462F56A67200856099 /* Resources */,
+				70D0F70D2F5BFDAF00A89FF0 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				70D0F70C2F5BFDAF00A89FF0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				70B6D84B2F56A67200856099 /* MoriShieldActionExtension */,
+			);
+			name = MoriShieldActionExtension;
+			packageProductDependencies = (
+			);
+			productName = MoriShieldActionExtension;
+			productReference = 70B6D8482F56A67200856099 /* MoriShieldActionExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		70D0F6F52F5BFC7600A89FF0 /* MoriUtils */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 70D0F7002F5BFC7600A89FF0 /* Build configuration list for PBXNativeTarget "MoriUtils" */;
+			buildPhases = (
+				70D0F6F12F5BFC7600A89FF0 /* Headers */,
+				70D0F6F22F5BFC7600A89FF0 /* Sources */,
+				70D0F6F32F5BFC7600A89FF0 /* Frameworks */,
+				70D0F6F42F5BFC7600A89FF0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				70D0F6F72F5BFC7600A89FF0 /* MoriUtils */,
+			);
+			name = MoriUtils;
+			packageProductDependencies = (
+			);
+			productName = MoriUtils;
+			productReference = 70D0F6F62F5BFC7600A89FF0 /* MoriUtils.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		700704412F358C5D00CE9053 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					700704482F358C5D00CE9053 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					70282B4F2F514C0B007A84D7 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					706713A82F5BCF7000B2450A = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					70B6D8472F56A67200856099 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					70D0F6F52F5BFC7600A89FF0 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+				};
+			};
+			buildConfigurationList = 700704442F358C5D00CE9053 /* Build configuration list for PBXProject "Mori" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 700704402F358C5D00CE9053;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7007044A2F358C5D00CE9053 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				700704482F358C5D00CE9053 /* Mori */,
+				70282B4F2F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension */,
+				70B6D8472F56A67200856099 /* MoriShieldActionExtension */,
+				706713A82F5BCF7000B2450A /* MoriShieldConfiguration */,
+				70D0F6F52F5BFC7600A89FF0 /* MoriUtils */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		700704472F358C5D00CE9053 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70282B4E2F514C0B007A84D7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		706713A72F5BCF7000B2450A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70B6D8462F56A67200856099 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70D0F6F42F5BFC7600A89FF0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		700704452F358C5D00CE9053 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70282B4C2F514C0B007A84D7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		706713A52F5BCF7000B2450A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70B6D8442F56A67200856099 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70D0F6F22F5BFC7600A89FF0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		70282B5A2F514C0B007A84D7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 70282B4F2F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension */;
+			targetProxy = 70282B592F514C0B007A84D7 /* PBXContainerItemProxy */;
+		};
+		706713B32F5BCF7000B2450A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 706713A82F5BCF7000B2450A /* MoriShieldConfiguration */;
+			targetProxy = 706713B22F5BCF7000B2450A /* PBXContainerItemProxy */;
+		};
+		70B6D8512F56A67200856099 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 70B6D8472F56A67200856099 /* MoriShieldActionExtension */;
+			targetProxy = 70B6D8502F56A67200856099 /* PBXContainerItemProxy */;
+		};
+		70D0F6FD2F5BFC7600A89FF0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 70D0F6F52F5BFC7600A89FF0 /* MoriUtils */;
+			targetProxy = 70D0F6FC2F5BFC7600A89FF0 /* PBXContainerItemProxy */;
+		};
+		70D0F7072F5BFDAB00A89FF0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 70D0F6F52F5BFC7600A89FF0 /* MoriUtils */;
+			targetProxy = 70D0F7062F5BFDAB00A89FF0 /* PBXContainerItemProxy */;
+		};
+		70D0F70C2F5BFDAF00A89FF0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 70D0F6F52F5BFC7600A89FF0 /* MoriUtils */;
+			targetProxy = 70D0F70B2F5BFDAF00A89FF0 /* PBXContainerItemProxy */;
+		};
+		70D0F7112F5BFDB300A89FF0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 70D0F6F52F5BFC7600A89FF0 /* MoriUtils */;
+			targetProxy = 70D0F7102F5BFDB300A89FF0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		700704522F358C5F00CE9053 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = QPJF73C9JH;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		700704532F358C5F00CE9053 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = QPJF73C9JH;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		700704552F358C5F00CE9053 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Mori/Mori.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QPJF73C9JH;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.Mori";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		700704562F358C5F00CE9053 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Mori/Mori.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QPJF73C9JH;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.Mori";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		70282B5E2F514C0B007A84D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MoriDeviceActivityMonitorExtension/MoriDeviceActivityMonitorExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QPJF73C9JH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MoriDeviceActivityMonitorExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MoriDeviceActivityMonitorExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.Mori.MoriDeviceActivityMonitorExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		70282B5F2F514C0B007A84D7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MoriDeviceActivityMonitorExtension/MoriDeviceActivityMonitorExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QPJF73C9JH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MoriDeviceActivityMonitorExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MoriDeviceActivityMonitorExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.Mori.MoriDeviceActivityMonitorExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		706713B52F5BCF7000B2450A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MoriShieldConfiguration/MoriShieldConfiguration.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QPJF73C9JH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MoriShieldConfiguration/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MoriShieldConfiguration;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.Mori.MoriShieldConfiguration";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		706713B62F5BCF7000B2450A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MoriShieldConfiguration/MoriShieldConfiguration.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QPJF73C9JH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MoriShieldConfiguration/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MoriShieldConfiguration;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.Mori.MoriShieldConfiguration";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		70B6D8552F56A67200856099 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MoriShieldActionExtension/MoriShieldActionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QPJF73C9JH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MoriShieldActionExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MoriShieldActionExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.Mori.MoriShieldActionExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		70B6D8562F56A67200856099 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MoriShieldActionExtension/MoriShieldActionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QPJF73C9JH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MoriShieldActionExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MoriShieldActionExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.Mori.MoriShieldActionExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		70D0F7012F5BFC7600A89FF0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QPJF73C9JH;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = "-.MoriUtils";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_MODULE = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		70D0F7022F5BFC7600A89FF0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QPJF73C9JH;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = "-.MoriUtils";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_MODULE = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		700704442F358C5D00CE9053 /* Build configuration list for PBXProject "Mori" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				700704522F358C5F00CE9053 /* Debug */,
+				700704532F358C5F00CE9053 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		700704542F358C5F00CE9053 /* Build configuration list for PBXNativeTarget "Mori" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				700704552F358C5F00CE9053 /* Debug */,
+				700704562F358C5F00CE9053 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		70282B5D2F514C0B007A84D7 /* Build configuration list for PBXNativeTarget "MoriDeviceActivityMonitorExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				70282B5E2F514C0B007A84D7 /* Debug */,
+				70282B5F2F514C0B007A84D7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		706713B82F5BCF7000B2450A /* Build configuration list for PBXNativeTarget "MoriShieldConfiguration" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				706713B52F5BCF7000B2450A /* Debug */,
+				706713B62F5BCF7000B2450A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		70B6D8542F56A67200856099 /* Build configuration list for PBXNativeTarget "MoriShieldActionExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				70B6D8552F56A67200856099 /* Debug */,
+				70B6D8562F56A67200856099 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		70D0F7002F5BFC7600A89FF0 /* Build configuration list for PBXNativeTarget "MoriUtils" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				70D0F7012F5BFC7600A89FF0 /* Debug */,
+				70D0F7022F5BFC7600A89FF0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 700704412F358C5D00CE9053 /* Project object */;
+}
