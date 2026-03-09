@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		70282B532F514C0B007A84D7 /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 70282B522F514C0B007A84D7 /* DeviceActivity.framework */; };
 		70282B5B2F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 70282B502F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		705D700E2F5E654600CB5CC6 /* Figma Frames.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 705D700D2F5E654600CB5CC6 /* Figma Frames.pdf */; };
 		706713AA2F5BCF7000B2450A /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 70B6D8492F56A67200856099 /* ManagedSettings.framework */; };
 		706713AC2F5BCF7000B2450A /* ManagedSettingsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 706713AB2F5BCF7000B2450A /* ManagedSettingsUI.framework */; };
 		706713B42F5BCF7000B2450A /* MoriShieldConfiguration.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 706713A92F5BCF7000B2450A /* MoriShieldConfiguration.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
@@ -140,6 +141,7 @@
 		700704492F358C5D00CE9053 /* Mori.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Mori.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		70282B502F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MoriDeviceActivityMonitorExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		70282B522F514C0B007A84D7 /* DeviceActivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceActivity.framework; path = System/Library/Frameworks/DeviceActivity.framework; sourceTree = SDKROOT; };
+		705D700D2F5E654600CB5CC6 /* Figma Frames.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "Figma Frames.pdf"; sourceTree = "<group>"; };
 		706713A92F5BCF7000B2450A /* MoriShieldConfiguration.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MoriShieldConfiguration.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		706713AB2F5BCF7000B2450A /* ManagedSettingsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettingsUI.framework; path = System/Library/Frameworks/ManagedSettingsUI.framework; sourceTree = SDKROOT; };
 		70B6D8482F56A67200856099 /* MoriShieldActionExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MoriShieldActionExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -258,6 +260,7 @@
 		700704402F358C5D00CE9053 = {
 			isa = PBXGroup;
 			children = (
+				705D700D2F5E654600CB5CC6 /* Figma Frames.pdf */,
 				7007044B2F358C5D00CE9053 /* Mori */,
 				70282B542F514C0B007A84D7 /* MoriDeviceActivityMonitorExtension */,
 				70B6D84B2F56A67200856099 /* MoriShieldActionExtension */,
@@ -481,6 +484,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				705D700E2F5E654600CB5CC6 /* Figma Frames.pdf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -898,6 +902,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = MoriShieldActionExtension/MoriShieldActionExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = QPJF73C9JH;
@@ -913,6 +918,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "-.Mori.MoriShieldActionExtension";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SKIP_INSTALL = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -927,6 +933,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = MoriShieldActionExtension/MoriShieldActionExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = QPJF73C9JH;
@@ -942,6 +949,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "-.Mori.MoriShieldActionExtension";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SKIP_INSTALL = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;

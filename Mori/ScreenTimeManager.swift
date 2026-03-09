@@ -29,6 +29,20 @@ class ScreenTimeManager {
         sharedDefaults?.integer(forKey: totalMinutesKey) ?? 0
     }
     
+    // MARK: - Streak Properties (Placeholder - to be implemented)
+    var currentStreak: Int {
+        sharedDefaults?.integer(forKey: "currentStreak") ?? 0
+    }
+    
+    var longestStreak: Int {
+        sharedDefaults?.integer(forKey: "longestStreak") ?? 0
+    }
+    
+    var todayUsageMinutes: Int {
+        // TODO: Calculate from timestamps for today
+        return 0
+    }
+    
     
     // MARK: - Tracking Control
     
@@ -78,7 +92,6 @@ class ScreenTimeManager {
         log_message("stopped tracking")
     }
     
-    // MARK: - Data Management
     
     func resetAllData() {
         sharedDefaults?.set(0, forKey: totalMinutesKey)

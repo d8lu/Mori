@@ -7,6 +7,7 @@
 
 import SwiftUI
 import FamilyControls
+import MoriUtils
 
 struct ContentView: View {
     @State private var authorizationStatus: AuthorizationStatus = .notDetermined

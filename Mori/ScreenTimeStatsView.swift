@@ -6,8 +6,9 @@
 //
 
 import SwiftUI
-internal import Combine
+import Combine
 import OSLog
+import MoriUtils
 
 
 struct ScreenTimeStatsView: View {
@@ -24,16 +25,15 @@ struct ScreenTimeStatsView: View {
     let logger = Logger()
     
     
-    // Poll timestamps less frequently (every 5 seconds instead of every 1)
     var body: some View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 24) {
-                    // Hero stat - Lifetime wasted
                     VStack(spacing: 8) {
-                        Text("Total Time Wasted")
+                        Text("Summary")
                             .font(.headline)
-                            .foregroundStyle(.secondary)
+                            .foregroundStyle(.primary)
+                            
                         
                         Text(formatTime(minutes: lifetimeMinutes))
                             .font(.system(size: 48, weight: .bold, design: .rounded))
@@ -45,21 +45,19 @@ struct ScreenTimeStatsView: View {
                     }
                     .padding()
                     .frame(maxWidth: .infinity)
-                    .background(.red.opacity(0.1))
+                    .background(.orange.opacity(1))
                     .clipShape(RoundedRectangle(cornerRadius: 16))
                     
-                    // Time period breakdown
                     VStack(spacing: 16) {
                         StatRow(period: "Today", minutes: todayMinutes)
                         StatRow(period: "This Week", minutes: thisWeekMinutes)
                         StatRow(period: "This Month", minutes: thisMonthMinutes)
                         StatRow(period: "This Year", minutes: thisYearMinutes)
                         Button("Test Log") {
-                            logger.error("ballsack MORI")
+                            logger.error("TESTING MORI")
                         }
                     }
                     
-                    // Fun/horrifying facts
                     VStack(alignment: .leading, spacing: 12) {
                         Text("Reality Check")
                             .font(.headline)
@@ -129,7 +127,7 @@ struct ScreenTimeStatsView: View {
                 }
                 .padding()
             }
-            .navigationTitle("Screen Time Waste")
+            .navigationTitle("Overview")
             
         }
     }

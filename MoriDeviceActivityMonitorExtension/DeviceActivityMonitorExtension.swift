@@ -43,25 +43,20 @@ func scheduleNotification(with title: String) {
     }
 }
 
-// Optionally override any of the functions below.
-// Make sure that your class name matches the NSExtensionPrincipalClass in your Info.plist.
 class DeviceActivityMonitorExtension: DeviceActivityMonitor {
     let sharedDefaults: UserDefaults
 
     override init() {
-        // Initialize properties FIRST
         if let suite = UserDefaults(suiteName:suiteName) {
             self.sharedDefaults = suite
         } else {
             self.sharedDefaults = UserDefaults.standard
         }
         
-        // THEN call super.init()
         super.init()
         
         scheduleNotification(with: "Extension initialized")
         
-        // Check if app group worked
         if sharedDefaults.description.contains(suiteName) {
             scheduleNotification(with: "App group: SUCCESS")
         } else {
